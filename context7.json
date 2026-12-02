@@ -1,0 +1,18 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Fillo",
+  "description": "Edit one form in Fillo or with an authorized tool. Render the published form by ID inside your product with React, Vue, Svelte, Astro, or browser JavaScript. Fillo handles validation, browser-direct uploads, and responses.",
+  "folders": [
+    "packages/core",
+    "packages/react",
+    "packages/dom",
+    "packages/cli",
+    "packages/mcp",
+    "plugins/fillo/skills/build-with-fillo"
+  ],
+  "excludeFolders": [
+    "dist",
+    "node_modules",
+    "test"
+  ]
+}

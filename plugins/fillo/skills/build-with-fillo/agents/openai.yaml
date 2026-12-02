@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build with Fillo"
+  short_description: "Build hosted and native forms with Fillo"
+  default_prompt: "Use $build-with-fillo to create or update a Fillo form and embed its published ID in this app."
