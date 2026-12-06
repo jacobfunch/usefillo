@@ -1,0 +1,34 @@
+{
+  "name": "fillo",
+  "version": "0.3.0",
+  "description": "Build and maintain native product forms with Fillo from your coding agent.",
+  "author": {
+    "name": "Fillo",
+    "url": "https://fillo.so"
+  },
+  "homepage": "https://fillo.so/agents",
+  "license": "MIT",
+  "keywords": ["forms", "file-requests", "uploads", "headless-forms", "react", "agents"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Fillo",
+    "shortDescription": "Build forms in your product",
+    "longDescription": "Create and edit forms inside your product. Add a public form page when you need one.",
+    "developerName": "Fillo",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://fillo.so",
+    "supportURL": "https://fillo.so/contact",
+    "privacyPolicyURL": "https://fillo.so/legal/privacy",
+    "termsOfServiceURL": "https://fillo.so/legal/terms",
+    "defaultPrompt": [
+      "Add a native Fillo form to this app.",
+      "Update this Fillo form to match my app's UI.",
+      "Create a shareable file request with my storage."
+    ],
+    "brandColor": "#26251E",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
