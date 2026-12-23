@@ -16,6 +16,8 @@
   <img src="https://img.shields.io/npm/l/@usefillo/mcp" alt="MIT license" />
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jacobfunch-usefillo-8ea98999/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jacobfunch-usefillo-8ea98999)
+
 The Fillo MCP server lets a coding agent create, edit, publish, and inspect responses for the same forms you open in the dashboard. Use an existing connection or run `npx @usefillo/cli login` once for the local server. Embed the actual form ID returned by `fillo_push_form`.
 
 ## Install
